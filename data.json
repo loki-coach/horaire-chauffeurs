@@ -1,6 +1,6 @@
 {
   "driver": {"id": "chauffeur-1", "name": "Olivier Landry", "role": "Temps plein"},
-  "generatedAt": "2026-12-07T13:49:10Z",
+  "generatedAt": "2026-12-08T12:07:00Z",
   "assignments": [
     {"id": "seed-01", "allDay": true, "endDate": "2026-09-02", "endTime": "17:00", "location": "CONTENU ÎLE D'ORLÉANS", "notes": "Importé du Planner Teams « TRANSPORT MARKETING & LIVRAISON » (export 2026-09-02).", "routeFrom": "", "routeTo": "", "startDate": "2026-09-02", "startTime": "08:00", "status": "confirme", "title": "Départ avec LC015 17h30", "type": "marketing", "unit": "LC015"},
     {"id": "seed-02", "allDay": false, "endDate": "2026-09-06", "endTime": "17:00", "location": "MICHIGAN", "notes": "Importé du Planner Teams « TRANSPORT MARKETING & LIVRAISON » (export 2026-09-02).", "routeFrom": "", "routeTo": "", "startDate": "2026-09-03", "startTime": "08:30", "status": "confirme", "title": "LC015 8:30 — Lake Erie", "type": "marketing", "unit": "LC015"},
